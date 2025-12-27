@@ -2,7 +2,7 @@
 
 A simple real-time fall detection system using Python and YOLOv8. Detects falls from webcam or test videos/images.
 
-![demo video](./result/tenor.gifs)
+![demo video](./result/tenor.gif)
 
 ## Project Structure
 
