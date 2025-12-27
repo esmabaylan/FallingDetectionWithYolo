@@ -6,7 +6,6 @@ A simple real-time fall detection system using Python and YOLOv8. Detects falls 
 
 ## Project Structure
 
-- labeling/ - Dataset labeling files  
 - result/ - Images and videos with detection results  
 - TestData/ - Test images and videos  
 - datasetpreparing.ipynb - Prepare dataset notebook  
